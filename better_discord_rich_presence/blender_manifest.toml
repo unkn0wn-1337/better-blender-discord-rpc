@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "better_discord_rich_presence"
+version = "1.1.0"
+name = "Better Discord Rich Presence"
+tagline = "Shows your Blender activity in Discord"
+maintainer = "unkn0wn1337"
+type = "add-on"
+website = "https://unkn0wn1337.de/"
+tags = ["System"]
+
+blender_version_min = "4.5.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 unkn0wn1337"]
